@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "notmyover",
+	"version": "${version}",
+	"name": "notmyover",
+	"description": "Catches Minecraft crashes before the game dies: shows the cause, offers to quit the game (auto in 60 seconds), exit the world, or open the logs.",
+	"authors": [
+		"Oleg"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/notmyover/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.notmyover.client.NotMyOverClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "notmyover.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
