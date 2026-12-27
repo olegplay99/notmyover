@@ -66,4 +66,4 @@ cd D:\Legacy\notmyover
 .\gradlew.bat deployMod     # соберёт build\libs\notmyover-1.0.0.jar и скопирует в D:\Legacy\game\mods
 ```
 
-Требуется перезапустить игру, чтобы мод загрузился (и чтобы выгрузился удалённый `champbounty`).
+Требуется перезапустить игру, чтобы мод загрузился.
